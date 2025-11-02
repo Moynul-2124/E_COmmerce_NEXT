@@ -7,7 +7,7 @@ const Page = async ({ params }) => {
   const { sima } = params;
 
   try {
-    const res = await fetch(`http://localhost:3004/cloth/${sima}`, {
+    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/${sima}`, {
       cache: "no-store",
     });
 

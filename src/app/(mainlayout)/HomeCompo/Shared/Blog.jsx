@@ -7,7 +7,7 @@ import Blog1 from '../FIxed/Blog1';
 
 const Blog = async() => {
     
-    const dhon =await fetch("http://localhost:3004/blog")
+    const dhon =await fetch(`${process.env.NEXT_PUBLIC_API_URL}/blog`)
 
     const mon = await dhon.json()
     

@@ -6,7 +6,7 @@ import Hero1 from './Hero1';
 
 const Hero = async({chat}) => {
     
-    const dhon = await fetch ("http://localhost:3008/products")
+    const dhon = await fetch (`${process.env.NEXT_PUBLIC_API_URL}/products`)
 
     const mon= await dhon.json()
     

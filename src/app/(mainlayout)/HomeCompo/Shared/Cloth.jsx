@@ -7,7 +7,7 @@ import Cloth2 from '../FIxed/Cloth2';
 
 const Cloth = async() => {
     
-    const dhon = await fetch("http://localhost:3004/cloth")
+    const dhon = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/cloth`)
     
     const mon = await dhon.json()
     

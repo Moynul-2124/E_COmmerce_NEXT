@@ -7,7 +7,7 @@ import Feature1 from '../FIxed/Feature1';
 
 const Feature = async() => {
     
-    const dhon = await fetch("http://localhost:3004/features")
+    const dhon = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/features`)
 
     const mon = await dhon.json()
     

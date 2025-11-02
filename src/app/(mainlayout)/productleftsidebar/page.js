@@ -11,11 +11,11 @@ import PP2 from './Fixed/PP2';
 const page = async () => {
 
 
-    const dhon = await fetch("http://localhost:3004/hot")
+    const dhon = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/hot`)
 
     const mon = await dhon.json()
 
-    const body = await fetch("http://localhost:3004/topics")
+    const body = await fetch(`${process.env.NEXT_PUBLIC_API_URL}topics`)
 
     const cody = await body.json()
 

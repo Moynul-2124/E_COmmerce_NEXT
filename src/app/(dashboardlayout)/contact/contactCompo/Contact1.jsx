@@ -27,7 +27,7 @@ const Contact1 = () => {
 
 
 
-            const dhon = await fetch("http://localhost:3008/topics")
+            const dhon = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/topics`)
 
             const mon = await dhon.json()
 
