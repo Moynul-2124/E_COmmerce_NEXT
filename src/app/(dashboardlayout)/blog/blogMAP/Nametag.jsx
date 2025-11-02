@@ -11,7 +11,7 @@
     useEffect(() => {
         const fetchTopics = async () => {   
         try {
-            const res = await fetch("http://localhost:3008/topics");
+            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URS}/topics`);
             const data = await res.json();
             setMon(data);
         } catch (error) {

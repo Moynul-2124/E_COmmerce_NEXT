@@ -9,7 +9,7 @@ const page = async ({ params }) => {
     const { sima } = await params
 
 
-    const dhon = await fetch(`http://localhost:3008/topics/${sima}`)
+    const dhon = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/topics/${sima}`)
 
     const mon = await dhon.json()
 

@@ -3,7 +3,7 @@
 
 
 import React from 'react';
-import { IoIosArrowDown } from "react-icons/io";
+
 
 const PP1 = ({ kamranga }) => {
 
