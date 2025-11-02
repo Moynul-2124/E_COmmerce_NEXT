@@ -31,9 +31,9 @@ const Page = async ({ params }) => {
       <div style={{ textAlign: "center", padding: "2rem", color: "crimson" }}>
         <h2>⚠️ Error</h2>
         <p>{error.message}</p>
-        <a href="/" style={{ color: "blue", textDecoration: "underline" }}>
+        <p href="/" style={{ color: "blue", textDecoration: "underline" }}>
           Go Back Home
-        </a>
+        </p>
       </div>
     );
   }

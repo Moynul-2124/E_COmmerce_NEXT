@@ -90,7 +90,7 @@ const page = async () => {
                             <div key={gu.name}>
 
                                 <p>{gu.category.map(nunu =>
-                                    <p><PP1 kamranga={nunu}></PP1></p>
+                                    <p key={nunu}><PP1 kamranga={nunu}></PP1></p>
                                 )}</p>
                             </div>
 
@@ -117,7 +117,7 @@ const page = async () => {
                             <div key={gu.name}>
 
                                 <p>{gu.weight.map(nunu =>
-                                    <p><PP1 kamranga={nunu}></PP1></p>
+                                    <p key={nunu}><PP1 kamranga={nunu}></PP1></p>
                                 )}</p>
                             </div>
 
@@ -147,7 +147,7 @@ const page = async () => {
                             <div key={gu.name}>
 
                                 <p>{gu.tags.map(nunu =>
-                                    <p><PP1 kamranga={nunu}></PP1></p>
+                                    <p key={nunu}><PP1 kamranga={nunu}></PP1></p>
                                 )}</p>
                             </div>
 
